@@ -16,6 +16,6 @@
     "jest-environment-jsdom": "29.4.1",
     "prettier": "2.8.8",
     "ts-jest": "29.0.5",
-    "tsup": "8.3.0"
+    "tsup": "8.3.5"
   }
 }
