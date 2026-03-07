@@ -9,7 +9,7 @@
   "dependencies": {
     "@paralleldrive/cuid2": "2.2.1",
     "@planetscale/database": "1.8.0",
-    "@trpc/server": "10.40.0",
+    "@trpc/server": "10.45.3",
     "@typebot.io/emails": "workspace:*",
     "ai": "3.3.15",
     "@typebot.io/env": "workspace:*",
@@ -39,7 +39,7 @@
     "node-html-parser": "6.1.5",
     "nodemailer": "6.9.15",
     "openai": "4.52.7",
-    "qs": "6.11.2",
+    "qs": "6.14.2",
     "stripe": "17.1.0"
   },
   "devDependencies": {
