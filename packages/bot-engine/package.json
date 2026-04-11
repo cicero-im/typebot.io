@@ -37,9 +37,9 @@
     "ky": "1.2.4",
     "libphonenumber-js": "1.10.37",
     "node-html-parser": "6.1.5",
-    "nodemailer": "6.9.15",
+    "nodemailer": "8.0.5",
     "openai": "4.52.7",
-    "qs": "6.11.2",
+    "qs": "6.14.2",
     "stripe": "17.1.0"
   },
   "devDependencies": {
