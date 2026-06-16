@@ -39,7 +39,7 @@
     "node-html-parser": "6.1.5",
     "nodemailer": "6.9.15",
     "openai": "4.52.7",
-    "qs": "6.11.2",
+    "qs": "6.15.2",
     "stripe": "17.1.0"
   },
   "devDependencies": {
